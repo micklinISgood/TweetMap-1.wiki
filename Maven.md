@@ -6,7 +6,7 @@ unzip apache-maven-3.3.9-bin.zip
 ```
 vim ~/.bash_profile
 ```
-Append this line
+Append bin location to ~/.bash_profile
 
 ```
 export PATH=/Users/micklin/Downloads/apache-maven-3.3.9/bin:$PATH
