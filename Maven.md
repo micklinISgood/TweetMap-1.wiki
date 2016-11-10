@@ -1,4 +1,21 @@
+Installation, (download)[http://maven.apache.org/install.html]
+```
+unzip apache-maven-3.3.9-bin.zip
+```
 	
+```
+vim ~/.bash_profile
+```
+Append this line
+
+```
+export PATH=/Users/micklin/Downloads/apache-maven-3.3.9/bin:$PATH
+``` 
+update bash_profile
+```
+source ~/.bash_profile
+```
+
 Try the maven-exec-plugin. From there:
 ```
 mvn exec:java -Dexec.mainClass="com.example.Main"
